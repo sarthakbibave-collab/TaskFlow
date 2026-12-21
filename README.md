@@ -192,25 +192,23 @@ The following application workflows were tested:
 - MongoDB data persistence.
 - Form submission and duplicate submission prevention.
 
-9. Screenshots
+## 9. Screenshots
 
-9. Screenshots
+### Dashboard
 
-Dashboard
+![Dashboard](./Screenshots/Dashboard.png)
 
-"Dashboard" (./Screenshots/Dashboard.png)
+### My Task List
 
-My Task List
+![My Task List](./Screenshots/Mytask%20List.png)
 
-"My Task List" (./Screenshots/Mytask%20List.png)
+### Search and Filter
 
-Search and Filter
+![Search and Filter](./Screenshots/Search_Filter.png)
 
-"Search and Filter" (./Screenshots/Search_Filter.png)
+### Edit Task
 
-Edit Task
-
-"Edit Task" (./Screenshots/edit_task.png)
+![Edit Task](./Screenshots/edit_task.png)
 10. AI Development Experience – Code0
 
 Code0 was used as an AI-assisted development tool during the development of TaskFlow.
