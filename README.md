@@ -45,9 +45,8 @@ Database:
 Development Tools:
 
 - Visual Studio Code
-- Code0 / OpenCode
+- Code0
 - Git and GitHub
-- Postman (if used for API testing)
 
 4. Project Architecture
 
@@ -66,22 +65,26 @@ The application works through the following flow:
 Architecture Flow:
 
 React.js Frontend
-↓
+       |
+       v
 Axios HTTP Requests
-↓
+       |
+       v
 Node.js + Express.js Backend
-↓
+       |
+       v
 Routes and Controllers
-↓
+       |
+       v
 Mongoose
-↓
+       |
+       v
 MongoDB Atlas
 
 5. Project Structure
 
 TaskFlow/
-
-TaskFlow/
+│
 ├── client/
 │   ├── src/
 │   │   ├── components/
@@ -105,6 +108,7 @@ TaskFlow/
 │   ├── server.js
 │   └── package.json
 │
+├── Screenshots/
 ├── .gitignore
 └── README.md
 
@@ -119,46 +123,45 @@ Prerequisites
 
 Step 1: Clone the Repository
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/sarthakbibave-collab/TaskFlow.git
 cd TaskFlow
 
-Step 2: Install Frontend Dependencies
+Step 2: Install Backend Dependencies
+
+cd server
+npm install
+
+Step 3: Install Frontend Dependencies
+
+Open another terminal in the TaskFlow root folder and run:
 
 cd client
 npm install
 
-Step 3: Install Backend Dependencies
-
-cd ../server
-npm install
-
 Step 4: Configure Environment Variables
 
-Create a ".env" file inside the server folder.
+Create a ".env" file inside the "server" folder.
 
-Add:
+Add the following configuration:
 
 PORT=5000
-MONGO_URI=your_mongodb_connection_string
+MONGO_URI=YOUR MONGODB CONNECT STRING
 
-Replace the placeholder with your own MongoDB Atlas connection string.
-
-Never upload your actual ".env" file or database credentials to GitHub.
 
 Step 5: Start the Backend
 
-cd server
+In the terminal opened inside the "server" folder, run:
+
 npm run dev
 
-The backend runs on:
+The backend runs at:
 
 http://localhost:5000
 
 Step 6: Start the Frontend
 
-Open another terminal:
+In the second terminal opened inside the "client" folder, run:
 
-cd client
 npm run dev
 
 Open the application in your browser:
@@ -168,11 +171,11 @@ http://localhost:5173
 7. API Endpoints
 
 Method| Endpoint| Description
-GET| /api/tasks| Get all tasks
-GET| /api/tasks/:id| Get task by ID
-POST| /api/tasks| Create a task
-PUT| /api/tasks/:id| Update a task
-DELETE| /api/tasks/:id| Delete a task
+GET| "/api/tasks"| Get all tasks
+GET| "/api/tasks/:id"| Get task by ID
+POST| "/api/tasks"| Create a task
+PUT| "/api/tasks/:id"| Update a task
+DELETE| "/api/tasks/:id"| Delete a task
 
 8. Testing
 
@@ -191,33 +194,35 @@ The following application workflows were tested:
 
 9. Screenshots
 
-## 9. Screenshots
+Dashboard
 
-### Dashboard
-![Dashboard](Screenshots/Dashboard.png)
+"Dashboard" (Screenshots/Dashboard.png)
 
-### My Task List
-![My Task List](Screenshots/Mytask%20List.png)
+My Task List
 
-### Search and Filter
-![Search and Filter](Screenshots/Search_Filter.png)
+"My Task List" (Screenshots/Mytask%20List.png)
 
-### Edit Task
-![Edit Task](Screenshots/edit_task.png)
+Search and Filter
+
+"Search and Filter" (Screenshots/Search_Filter.png)
+
+Edit Task
+
+"Edit Task" (Screenshots/edit_task.png)
 
 10. AI Development Experience – Code0
 
-Code0 / OpenCode was used as an AI-assisted development tool during the development of TaskFlow.
+Code0 was used as an AI-assisted development tool during the development of TaskFlow.
 
 The following activities were performed with AI assistance:
 
-1. Reviewed the application architecture and project structure.
-2. Identified potential frontend and backend issues.
-3. Improved backend validation and error handling.
-4. Identified and fixed the task editing form's stale-value issue.
-5. Improved form submission handling and duplicate submission prevention.
+1. Project Architecture Review: Reviewed the application architecture and project structure.
+2. Code Review: Identified potential frontend and backend issues.
+3. Backend Validation: Improved backend validation and error handling.
+4. React Form Issue Resolution: Identified and fixed the task editing form's stale-value issue.
+5. Form Submission Improvement: Improved form submission handling and duplicate submission prevention.
 
-AI suggestions were reviewed and applied during development to improve application quality and functionality.
+AI suggestions were reviewed, understood, and tested during development to improve application quality and functionality.
 
 11. Known Limitations
 
